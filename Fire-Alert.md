@@ -1,5 +1,3 @@
-# Alert
-
 we have created a magic class for making a toaster alert using `session()` the class takes the message and the type and handles it on the front end.
 
 ## Using
