@@ -1,15 +1,12 @@
+we are recommending using our environment to make the project work will we are using ubuntu Linux and laravel valet +
 
-<a name="install-backbox-linux"></a>
 
-## [Install BackBox Linux](#install-backbox-linux)
+## Install BackBox Linux
 
 we are like to use [BackBox](https://www.backbox.org/download/) Linux it's has a lot of tools and supports our environment, so from the link we keep downloading the ISO image and putting it in USB using [Rufus](https://rufus.ie/en/) and then boot your computer into it
 
-<hr>
 
-<a name="install-dependencies-packages"></a>
-
-## [Install dependencies packages](#install-dependencies-packages)
+## Install dependencies packages
 
 let's start by opening our terminal and updating the system to the last one, and after that install some packages
 
@@ -30,11 +27,8 @@ after it finished reboot your computer and after that run this command
 sudo apt-get install network-manager libnss3-tools jq xsel
 ```
 
-<hr>
 
-<a name="install-php--its-extensions"></a>
-
-## [Install PHP & it's extensions](#install-php--its-extensions)
+## Install PHP & it's extensions
 
 ```bash
 sudo apt install php8.0-fpm
@@ -44,11 +38,7 @@ sudo apt install php8.0-fpm
 sudo apt install php8.0-cli php8.0-common php8.0-curl php8.0-mbstring php8.0-opcache php8.0-readline php8.0-xml php8.0-zip php8.0-mysql php8.0-gd
 ```
 
-<hr>
-
-<a name="install-mysql-server"></a>
-
-## [Install MySql Server](#install-mysql-server)
+## Install MySql Server
 
 ```bash
 sudo apt-get -y install mysql-server
@@ -80,11 +70,8 @@ mysql> FLUSH PRIVILEGES;
 mysql> exit;
 ```
 
-<hr>
 
-<a name="install-composer"></a>
-
-## [Install Composer](#install-composer)
+## Install Composer
 
 ```bash
 sudo apt install curl
@@ -97,7 +84,7 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
 
 <a name="install-valet-linux"></a>
 
-## [Install Valet Linux+](#install-valet-linux)
+## Install Valet Linux+
 
 ```bash
 composer global require genesisweb/valet-linux-plus
@@ -123,11 +110,8 @@ valet install
 
 it will ask you for a password input `12345678`
 
-<hr>
 
-<a name="install-phpmyadmin"></a>
-
-## [Install PHPmyadmin](#install-phpmyadmin)
+## Install PHPmyadmin
 
 the valet has been installed now, let's go and install PHPMyAdmin and link it with the .test subdomain using valet
 first of all, create a folder for your sites on the home directory ~
