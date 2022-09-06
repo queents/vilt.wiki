@@ -13,8 +13,12 @@ it will accept some methods like
 ```php
 ->label(string), 
 ->placeholder(string), 
+->hint(string), 
+->tab(string),
+->validation(array),
 ->searchable(bool), 
 ->sortable(bool), 
+->over(bool),
 ->required(bool), 
 ->unique(bool)
 ->list(bool)
