@@ -1,0 +1,103 @@
+# VILT Framework
+
+we build the admin panel to support VILT Stack Community please before you use this admin panel generator review the stack
+It's highly recommended to avoid using `VSCode` Or `PHPStorm`, instead, use `Atom` text-editor for a better development environment.
+
+## Overview
+
+<b>Vilt</b> is build to make it easy to development web apps and API by generate files of CRUD operations and support helpers of tones of functions to make it easy to manage and use framework services.
+
+## Features
+
+- [x] CURD Generator Web / API
+- [x] HMVC Architecture
+- [x] Authentication & User Manager 
+- [x] Responsive UI Using Admin One Template
+- [x] Support RTL Multi Languages
+- [x] Table Builder
+- [x] Form Builder
+- [x] Resource Builder
+- [x] Page Builder
+- [x] Actions Builder
+- [x] Modals Builder
+- [x] Widgets Builder
+- [x] Menu Builder
+
+## Install
+
+```bash
+composer require queents/vilt
+```
+Now Install VILT
+
+```bash
+php artisan vilt:install
+```
+
+run NPM or YARN to install and build assets
+
+```bash
+npm i & npm run build
+```
+
+OR
+
+```bash
+yarn & yarn build
+```
+
+Generate Username and Password for Dashboard
+
+```bash
+php artisan roles:install
+```
+
+## Plugins
+
+1. <b><a href="https://github.com/queents/settings-module" target="_blank">Settings Module</a></b> <small>GUI to save key and value on database and cache it</small>
+2. <b><a href="https://github.com/queents/translations-module" target="_blank">Translations Module</a></b> <small>Database Base Translations Keys with Google Translations API Integration</small>
+3. <b><a href="https://github.com/queents/auth-module" target="_blank">Auth Module</a></b> <small>convert any Model to Auth Model with full API</small>
+4. <b><a href="https://github.com/queents/artisan-module" target="_blank">Artisan Module</a></b> <small>run artisan commands using GUI</small>
+5. <b><a href="https://github.com/queents/browser-module" target="_blank">Browser Module</a></b> <small>browse the file inside your app</small>
+6. <b><a href="https://github.com/queents/menus-module" target="_blank">Menu Module</a></b> <small>Menu manager and generator for Database</small>
+7. <b><a href="https://github.com/queents/notifications-module" target="_blank">Notifications Module</a></b> <small>multi channels and vendors like FCM / Pusher</small>
+
+## Support
+
+you can join our discord server to get support [VILT Discord](https://discord.gg/HUNYbgKDdx)
+
+
+## Changelog
+
+Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
+
+## Credits
+
+Vilt Admin use internally some open-source third-party libraries/packages, many thanks to the web community, it will be very good if you are review it before start using our framework:
+1. <b><a href="https://laravel.com/" target="_blank">Laravel</a></b> <small>Main Framework</small>
+2. <b><a href="https://inertiajs.com/" target="_blank">InertiaJS</a></b> <small>VueJs Framework</small>
+3. <b><a href="https://tailwindcss.com/" target="_blank">TailwindCSS</a></b> <small>Style Kit</small>
+4. <b><a href="https://vuejs.org/" target="_blank">VueJs</a></b> <small>Javascript framework</small>
+5. <b><a href="https://filamentphp.com/" target="_blank">Filament</a></b> <small>It's a very creative admin panel for TALL stack</small>
+6. <b><a href="https://www.infyom.com/open-source" target="_blank">Infyom</a></b> <small>APIs Scaffolding</small>
+7. <b><a href="https://laravel.com/docs/8.x/sanctum" target="_blank">Laravel Sanctum</a></b> <small>APIs Token Auth</small>
+8.  <b><a href="https://spatie.be/docs/laravel-permission/v4/introduction" target="_blank">Laravel Permission</a></b> <small>User ACL</small>
+9.  <b><a href="https://nwidart.com/laravel-modules/v6/introduction" target="_blank">Laravel Module</a></b> <small>MVC Modular Arch</small>
+10.  <b><a href="https://laravel-excel.com/" target="_blank">Laravel Excel</a></b> <small>Import & Export Excel</small>
+11.  <b><a href="https://github.com/spatie/laravel-sitemap" target="_blank">Laravel Sitemap</a></b> <small>Sitemap Generator</small>
+12. <b><a href="https://github.com/spatie/laravel-translatable" target="_blank">Laravel Translatable</a></b> <small>Translation UI</small>
+13. <b><a href="https://github.com/spatie/laravel-medialibrary" target="_blank">Laravel Media Library</a></b> <small>Media & Upload</small>
+14. <b><a href="https://github.com/spatie/laravel-backup" target="_blank">Laravel Backup</a></b> <small>Backup</small>
+15. <b><a href="https://larecipe.binarytorch.com.my/" target="_blank">LaRecipe</a></b> <small>Documentations UI</small>
+
+## Contributors
+
+- [Fady Mondy](https://github.com/3x1io)
+- [Mohamed Ibrahem](https://github.com/marious)
+- [Khaled Abodaif](https://github.com/khaledAbodaif)
+- [Ahmed Elbanna](https://github.com/Ahmed-Elbanna-Git)
+
+## License
+
+The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+
