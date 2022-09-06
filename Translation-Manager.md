@@ -1,5 +1,7 @@
 you can add more translations to your app by using `langs(){}` method on the `Resource` class
 
+## Using
+
 ```php
 public function langs(){
     return [
