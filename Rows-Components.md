@@ -15,7 +15,7 @@ it will accept some methods like
 ->placeholder(string), 
 ->hint(string), 
 ->tab(string),
-->validation(array),
+->validation(array), // ["created"=> "", "update"=> ""]
 ->searchable(bool), 
 ->sortable(bool), 
 ->over(bool),
