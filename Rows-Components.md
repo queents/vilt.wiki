@@ -24,19 +24,23 @@ all of the components accept some methods like
 
 ## Text
 
-you can use `Text::class` to build a text input like this, this class working with vue `ViltText.vue`
+you can use `Text::class` to build a text input like this
 
 ```php
 Text::make('name');
 ```
 
+this class working with vue `ViltText.vue`
+
 ## Number
 
-you can use `Number::class` to build a text input like this, this class working with vue `ViltNumber.vue`
+you can use `Number::class` to build a number input like this
 
 ```php
 Number::make('name');
 ```
+
+this class working with vue `ViltNumber.vue`
 
 it's accept more methods
 
@@ -46,4 +50,32 @@ it's accept more methods
 ->step(int)
 ```
 
+## Tel
 
+you can use `Tel::class` to build a phone input like this
+
+```php
+Number::make('name');
+```
+
+this class working with vue `ViltNumber.vue`
+
+## Toggle
+
+you can use `Toggle::class` to build a bool input like this
+
+```php
+Toggle::make('name');
+```
+
+this class working with vue `ViltSwitch.vue`
+
+## Color
+
+you can use `Color::class` to build a bool input like this
+
+```php
+Color::make('name');
+```
+
+this class working with vue `ViltColor.vue`
