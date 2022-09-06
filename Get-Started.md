@@ -1,4 +1,4 @@
-the task is very easy, we just need to build a blog CMS system using TALL stack using this map
+the task is very easy, we just need to build a blog CMS system using VILT stack using this map
 
 ## App Schema
 
