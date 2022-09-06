@@ -11,4 +11,4 @@ To use the `Alert` class is easy at the end of any method you can clickable
 return Alert::make(__('Your Message'))->type('success')->fire();
 ```
 
-the method has 2 types` success`, and `danger` to handle the response
+the method has 2 types `success`, and `danger` to handle the response
