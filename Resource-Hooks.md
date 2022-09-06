@@ -41,9 +41,67 @@ public function afterIndexAPI(LengthAwarePaginator $data,Request $request): void
 ```
 
 ## Store Hooks
+```php
+public function beforeStore(Request $request): Request
+{
+   return $request;
+}
+```
 
+```php
+public function beforeStoreAPI(Request $request): Request
+{
+   return $request;
+}
+```
+
+```php
+public function afterStore(Request $request, $record): void {}
+```
+
+```php
+public function afterStoreAPI(Request $request, $record): void {}
+```
 
 ## Show Hooks
+
+```php
+public function beforeShow(Request $request, $record)
+{
+   return $record;
+}
+```
+
+```php
+public function beforeShowQuery($query, Request $request, array $rows): void {}
+```
+
+```php
+public function beforeShowQueryAPI($query, Request $request,array $rows): void {}
+```
+
+```php
+public function afterShowQuery($record, Request $request, array $rows): void {}
+```
+
+```php
+public function afterShowQueryAPI($record, Request $request, array $rows): void {}
+```
+
+```php
+public function beforeShowAPI(Request $request, $record)
+{
+   return $record;
+}
+```
+
+```php
+public function afterShow(Request $request, $record): void {}
+```
+
+```php
+public function afterShowAPI(Request $request, $record): void {}
+```
 
 ## Update Hooks
 
