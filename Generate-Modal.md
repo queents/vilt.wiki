@@ -27,7 +27,7 @@ class CustomModal extends Modals
 }
 ```
 
-set your data and define the action class on `ResourceName/Components.php` trait like this
+set your data and define the modal class on `ResourceName/Components.php` trait like this
 
 ```php
 public function components(): array {
