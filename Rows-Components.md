@@ -9,6 +9,7 @@ all of the components accept some methods like
 ->placeholder(string), 
 ->hint(string), 
 ->tab(string),
+->default(static),
 ->type(string), // Like password, color ..
 ->validation(array), // ["created"=> "", "update"=> ""]
 ->searchable(bool), 
@@ -31,6 +32,16 @@ Text::make('name');
 ```
 
 this class working with vue `ViltText.vue`
+
+## Textarea
+
+you can use `Textarea::class` to build a textarea input like this
+
+```php
+Textarea::make('name');
+```
+
+this class working with vue `ViltTextArea.vue`
 
 ## Number
 
@@ -55,10 +66,20 @@ it's accept more methods
 you can use `Tel::class` to build a phone input like this
 
 ```php
-Number::make('name');
+Tel::make('name');
 ```
 
-this class working with vue `ViltNumber.vue`
+this class working with vue `ViltTel.vue`
+
+## Email
+
+you can use `Email::class` to build a email input like this
+
+```php
+Email::make('name');
+```
+
+this class working with vue `ViltEmail.vue`
 
 ## Toggle
 
@@ -72,7 +93,7 @@ this class working with vue `ViltSwitch.vue`
 
 ## Color
 
-you can use `Color::class` to build a bool input like this
+you can use `Color::class` to build a color input like this
 
 ```php
 Color::make('name');
@@ -82,7 +103,7 @@ this class working with vue `ViltColor.vue`
 
 ## Date
 
-you can use `Date::class` to build a bool input like this
+you can use `Date::class` to build a date input like this
 
 ```php
 Date::make('name');
@@ -93,7 +114,7 @@ this class working with vue `ViltDate.vue`
 
 ## DateTime
 
-you can use `DateTime::class` to build a bool input like this
+you can use `DateTime::class` to build a datetime input like this
 
 ```php
 DateTime::make('name');
@@ -104,10 +125,33 @@ this class working with vue `ViltDateTime.vue`
 
 ## Time
 
-you can use `Time::class` to build a bool input like this
+you can use `Time::class` to build a time input like this
 
 ```php
 Time::make('name');
 ```
 
 this class working with vue `ViltTime.vue`
+
+## Select
+
+you can use `Select::class` to build a select input like this
+
+```php
+Select::make('name');
+```
+
+this class working with vue `ViltSelect.vue`
+
+it's has some more methods to set options
+
+```php
+->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
+->trackByName(string)
+->trackById(string)
+->multi(bool)
+```
+
+
+
+
