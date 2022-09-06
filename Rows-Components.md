@@ -1,14 +1,8 @@
 we are using rows on every resource we build to manage the form builder and we have a lot of methods and types for these rows
 
-## Text
+## Row Methods
 
-you can use `Text::class` to build a text input like this, this class working with vue `ViltText.vue`
-
-```php
-Text::make('name');
-```
-
-it will accept some methods like
+all of the components accept some methods like
 
 ```php
 ->label(string), 
@@ -26,6 +20,30 @@ it will accept some methods like
 ->list(bool)
 ->create(bool)
 ->edit(bool)
+```
+
+## Text
+
+you can use `Text::class` to build a text input like this, this class working with vue `ViltText.vue`
+
+```php
+Text::make('name');
+```
+
+## Number
+
+you can use `Number::class` to build a text input like this, this class working with vue `ViltNumber.vue`
+
+```php
+Number::make('name');
+```
+
+it's accept more methods
+
+```php
+->min(int),
+->max(int),
+->step(int)
 ```
 
 
