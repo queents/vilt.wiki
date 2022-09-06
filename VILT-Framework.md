@@ -21,35 +21,6 @@ It's highly recommended to avoid using `VSCode` Or `PHPStorm`, instead, use `Ato
 - [x] Widgets Builder
 - [x] Menu Builder
 
-## Install
-
-```bash
-composer require queents/vilt
-```
-Now Install VILT
-
-```bash
-php artisan vilt:install
-```
-
-run NPM or YARN to install and build assets
-
-```bash
-npm i & npm run build
-```
-
-OR
-
-```bash
-yarn & yarn build
-```
-
-Generate Username and Password for Dashboard
-
-```bash
-php artisan roles:install
-```
-
 ## Plugins
 
 1. <b><a href="https://github.com/queents/settings-module" target="_blank">Settings Module</a></b> <small>GUI to save key and value on database and cache it</small>
