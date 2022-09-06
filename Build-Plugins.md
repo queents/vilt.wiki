@@ -66,3 +66,5 @@ to publish the package to the GitHub please change the composer.json inside your
 
 after that upload your package to your GitHub, please make the end of the name to be `-module`
 
+now go to the GitHub and create a release for the package and publish it on the packagist.com
+
