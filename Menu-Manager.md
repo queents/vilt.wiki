@@ -2,8 +2,10 @@ you can easily add a new item to the menu with the magic class `Menu::class` to 
 
 ## Register Menu on Resource
 
+to add new menu item inside your resource just use this method inside your resource class
+
 ```php 
-public function menus()
+public function menus(): array
 {
     $menus = [
         $this->group => Menu::make(Str::ucfirst($this->table))->lang($this->table . '.sidebar')->icon($this->icon)->route($this->table . '.index')->can('view_any_' . $this->table)
@@ -13,6 +15,8 @@ public function menus()
 ```
 
 ## Register Menu on Provider
+4780
+to register menu item globally without resource file you can use your module provider and inside `boot()` method add this method
 
 ```php
 VILT::registerMenu(Menu::make('Settings')->label('setting.sidebar')->icon('bx bxs-cog')->route('settings')->can(true)->group('Settings')->key('main'));
