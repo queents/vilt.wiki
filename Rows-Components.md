@@ -152,6 +152,96 @@ it's has some more methods to set options
 ->multi(bool)
 ```
 
+## HasOne
+
+you can use `HasOne::class` to build a select input like this
+
+```php
+HasOne::make('name');
+```
+
+this class working with vue `ViltHasOne.vue`
+
+it's has some more methods to set options
+
+```php
+->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
+->trackByName(string)
+->trackById(string)
+->relation(string)
+->model(Model::class)
+```
+
+
+## Relation
+
+you can use `Relation::class` to build a select input like this
+
+```php
+Relation::make('name');
+```
+
+this class working with vue `ViltRelation.vue`
+
+it's has some more methods to set options
+
+```php
+->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
+->trackByName(string)
+->trackById(string)
+->relation(string)
+->model(Model::class)
+```
+
+## Repeater
+
+you can use `Repeater::class` to build a repeater input like this
+
+```php
+Repeater::make('name');
+```
+
+this class working with vue `ViltRepeater.vue`
+
+it has some more methods to set options
+
+```php
+->options(array) // it must has row like Text::make(), Select::make()
+```
+
+## Schema
+
+you can use `Schema::class` to build a json input like this
+
+```php
+Schema::make('name');
+```
+
+this class working with vue `ViltSchema.vue`
+
+it has some more methods to set options
+
+```php
+->options(array) // it must has row like Text::make(), Select::make()
+```
+
+## Media
+
+you can use `Media::class` to build a file input like this
+
+```php
+Media::make('name');
+```
+
+this class working with vue `ViltMedia.vue`
+
+it has some more methods to set options
+
+```php
+->max(int)
+->multi(bool)
+->type(string) // 'image', 'file'
+```
 
 
 
