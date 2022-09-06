@@ -39,6 +39,44 @@ the generator will generate 6 files for you
 
 5- 2 Traits will be generated inside your `Traits` folder `Translations` and `Components`
 
+## Use Import & Export
+
+our resource class support import & export using `Laravel-Excel` package
+
+first please install [laravel-excel](https://laravel-excel.com/)
+
+```bash
+composer require maatwebsite/excel -W
+```
+
+after that go to the `Modules\Base\Config` and do like this
+
+```php
+return [
+    'excel_import' => true,
+    'excel_export' => true
+];
+```
+
+to disable import or export on any resource just use
+
+```php
+ public ?bool $import = false;
+```
+
+```php
+ public ?bool $export = false;
+```
+## Resource API
+
+to active API for any resource just make 
+
+```php
+ public ?bool $api = true
+```
+
+and you will get a full API CRUD on /api path
+
 ## Resource Hooks
 
 the resource class has a lot of hooks to handle the data on every method.
