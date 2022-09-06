@@ -1,5 +1,7 @@
 you can easily add a new item to the menu with the magic class `Menu::class` to add a new Menu you can add it from the provider or you can add it to the resource on the `menus()` method
 
+## Register Menu on Resource
+
 ```php 
 public function menus()
 {
