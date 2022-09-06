@@ -65,6 +65,17 @@ Textarea::make('name');
 
 this class working with vue `ViltTextArea.vue`
 
+## Rich
+
+you can use `Rich::class` to build a richtext input like this
+
+```php
+Rich::make('name');
+```
+
+this class working with vue `ViltRich.vue`
+
+
 ## Number
 
 you can use `Number::class` to build a number input like this
