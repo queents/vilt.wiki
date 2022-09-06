@@ -15,7 +15,7 @@ public function menus(): array
 ```
 
 ## Register Menu on Provider
-4780
+
 to register menu item globally without resource file you can use your module provider and inside `boot()` method add this method
 
 ```php
