@@ -14,7 +14,7 @@ after you fill migration with your schema run migration
 php artisan migrate
 ```
 
-## Start Generate
+## Generate Command
 
 now it's time for building the resource just run this command with the table name
 
