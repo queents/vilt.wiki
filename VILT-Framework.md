@@ -1,5 +1,3 @@
-# VILT Framework
-
 we build the admin panel to support VILT Stack Community please before you use this admin panel generator review the stack
 It's highly recommended to avoid using `VSCode` Or `PHPStorm`, instead, use `Atom` text-editor for a better development environment.
 
