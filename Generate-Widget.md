@@ -28,7 +28,7 @@ class CustomWidget extends Widgets
 }
 ```
 
-set your data and define the action class on `ResourceName/Components.php` trait like this
+set your data and define the widget class on `ResourceName/Components.php` trait like this
 
 ```php
 public function components(): array {
