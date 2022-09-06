@@ -79,3 +79,35 @@ Color::make('name');
 ```
 
 this class working with vue `ViltColor.vue`
+
+## Date
+
+you can use `Date::class` to build a bool input like this
+
+```php
+Date::make('name');
+```
+
+this class working with vue `ViltDate.vue`
+
+
+## DateTime
+
+you can use `DateTime::class` to build a bool input like this
+
+```php
+DateTime::make('name');
+```
+
+this class working with vue `ViltDateTime.vue`
+
+
+## Time
+
+you can use `Time::class` to build a bool input like this
+
+```php
+Time::make('name');
+```
+
+this class working with vue `ViltTime.vue`
