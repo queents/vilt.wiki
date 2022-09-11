@@ -20,6 +20,10 @@ This package is used to generate an admin panel for you with a CRUD generator us
 - [x] Widgets Builder
 - [x] Menu Builder
 
+## Docs
+
+- [Install](https://github.com/queents/vilt/wiki/Install)
+
 ## Support
 
 you can join our discord server to get support [VILT Discord](https://discord.gg/HUNYbgKDdx)
