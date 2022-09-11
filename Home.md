@@ -23,6 +23,7 @@ This package is used to generate an admin panel for you with a CRUD generator us
 ## Docs
 
 - [Install](https://github.com/queents/vilt/wiki/Install)
+- [Environment Setup](https://github.com/queents/vilt/wiki/Environment-Setup)
 
 ## Support
 
