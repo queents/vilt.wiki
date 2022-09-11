@@ -27,7 +27,7 @@ to build a tabs form you need to use the `Tabs` class with `Form` class on the r
 ```php
 public  function form(): FormComponent
 {
-    return Form::make('tabs')->tabs([
+    return FormComponent::make('tabs')->tabs([
         Tab::make('basic')->label(__('Basic')),
         Tab::make('media')->label(__('Media')),
         Tab::make('amenities')->label(__('Amenities')),
