@@ -1,9 +1,8 @@
-we build the admin panel to support VILT Stack Community please before you use this admin panel generator review the stack
-It's highly recommended to avoid using `VSCode` Or `PHPStorm`, instead, use `Atom` text-editor for a better development environment.
+This package is used to generate an admin panel for you with a CRUD generator using VILT stack and Admin One Theme.
 
 ## Overview
 
-<b>Vilt</b> is build to make it easy to development web apps and API by generate files of CRUD operations and support helpers of tones of functions to make it easy to manage and use framework services.
+<b>Vilt</b> is built to make it easy to develop web apps and API by generating files of CRUD operations and support helpers of tonnes of functions to make it easy to manage and use framework services.
 
 ## Features
 
