@@ -1,11 +1,31 @@
-our framework has a form class that can use to set the form type between `modal` or `tabs` so you can convert a form to multi-steps with just the backend method
+our framework has a form class that can use to set the form type between `modal` or `tabs`, `page` so you can convert a form to multi-steps with just the backend method
+
+
+## Page
+
+you can use the form on views when you make it as `page` like
+
+```php
+public function form(): FormComponent
+{
+   return FormComponent::make('page');
+}
+```
+
+after that use this command to generate your views
+
+```bash
+php artisan vilt:views
+```
+
+it will generate a 3 views for use on the `Resources/views`, you can custom it as you like.
 
 ## Tabs
 
 to build a tabs form you need to use the `Tabs` class with `Form` class on the resource like
 
 ```php
-public  function form()
+public  function form(): FormComponent
 {
     return Form::make('tabs')->tabs([
         Tab::make('basic')->label(__('Basic')),
