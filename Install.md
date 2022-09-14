@@ -7,6 +7,19 @@ Now Install VILT
 php artisan vilt:install
 ```
 
+go to .env and add 
+
+```env
+THEME_MODULE=UI
+```
+
+than clear the cache
+
+```bash
+php artisan config:clear
+```
+
+
 run NPM or YARN to install and build assets
 
 ```bash
