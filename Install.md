@@ -13,6 +13,14 @@ go to .env and add
 THEME_MODULE=UI
 ```
 
+or 
+
+```env
+THEME_MODULE=FilamentUI
+```
+
+as selected UI theme
+
 than clear the cache
 
 ```bash
