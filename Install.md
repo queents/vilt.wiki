@@ -40,6 +40,12 @@ OR
 yarn & yarn build
 ```
 
+run migration 
+
+```bash
+php artisan migrate
+```
+
 Generate Username and Password for Dashboard
 
 ```bash
