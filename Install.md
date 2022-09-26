@@ -51,3 +51,13 @@ Generate Username and Password for Dashboard
 ```bash
 php artisan roles:install
 ```
+
+when you try to access profile you may get an error because of `two_factor_confirmed_at` filed it's can fix by easy make a new migration and add it
+
+```php
+        Schema::table('users', function (Blueprint $table) {
+              $table->timestamp('two_factor_confirmed_at')
+                        ->after('two_factor_recovery_codes')
+                        ->nullable();
+        });
+```
