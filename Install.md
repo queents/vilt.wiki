@@ -61,3 +61,9 @@ Schema::table('users', function (Blueprint $table) {
      ->nullable();
 });
 ```
+
+and run migrate
+
+```bash
+php artisan migrate
+```
