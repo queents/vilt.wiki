@@ -19,6 +19,8 @@ or
 THEME_MODULE=Filamentui
 ```
 
+
+
 as selected UI theme
 
 than clear the cache
@@ -38,6 +40,17 @@ OR
 
 ```bash
 yarn & yarn build
+```
+
+if you select Fialmentui please add
+
+
+```bash
+yarn add tippy.js firebase vue-spinner
+```
+
+```bash
+yarn build
 ```
 
 run migration 
