@@ -10,13 +10,13 @@ php artisan vilt:install
 go to .env and add 
 
 ```env
-THEME_MODULE=UI
+THEME_MODULE=Ui
 ```
 
 or 
 
 ```env
-THEME_MODULE=FilamentUI
+THEME_MODULE=Filamentui
 ```
 
 as selected UI theme
