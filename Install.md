@@ -42,7 +42,7 @@ OR
 yarn & yarn build
 ```
 
-if you select Fialmentui please add
+if you select Filamentui please add
 
 
 ```bash
