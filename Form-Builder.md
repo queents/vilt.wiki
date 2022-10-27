@@ -225,6 +225,8 @@ it has some more methods for setting options
 ->model(Model::class)
 ```
 
+you can use `->add()` to make a simple CRUD with a button after the input and when you add new one it will appended to the select input.
+
 
 ## Relation
 
