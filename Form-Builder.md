@@ -63,6 +63,7 @@ all of the components accept some methods like
 ->list(bool)
 ->create(bool)
 ->edit(bool)
+->col(int)
 ```
 
 ## Text
@@ -307,4 +308,57 @@ you can use a media lib on update "1.0.14" by use this method
 I will gave you access to media lib and you can select any image [working on single image only for now], or get image for URL as option
 
 
+## Reactive Input
+
+you can hide and show any input by using condition by reactive methods like
+
+```php
+Text::make('name')
+  ->reactive()
+  ->reactiveRow('active')
+  ->reactiveBy('id')
+  ->reactiveWhere(1)
+  ->col(6)
+  ->label(__('name'))
+  ->required()
+  ->validation([
+    "create" => "required|string|max:255",
+    "update" => "required|string|max:255"
+  ]),
+```
+
+`->reactive()` tell the input you must hide until you get a condition.
+`->reactiveRow()` tell the input which row has the value that makes the current row show or hide.
+`->reactiveBy()` to make the row access object and it can be null if the value or reactiveRow is just string or int.
+`->reactiveWhere()` the condition of the selected row value like when you check the id it can be 1 or 2.
+
+
+## API call on change
+
+sometime you need to make an API request when the select box changed we are make it easy for you to do that by use `->api()` method on `HasOne::class` or `Relation::class` like
+
+```php
+
+HasOne::make('model_id')
+  ->reactive()
+  ->reactiveRow('privacy')
+  ->reactiveBy('id')
+  ->reactiveWhere('private')
+  ->validation("nullable|array")
+  ->relation('model'),
+
+Select::make('model_type')
+  ->label(__('Type'))
+  ->validation("required|array")
+  ->options([
+    Option::make(__("Users"))->id("App\Models\User")->api('model_id', "App\Models\User", __("Users")),
+    Option::make(__("Accounts"))->id("App\Models\Account")->api('model_id', "App\Models\Account", __("Accounts"))
+  ]),
+``` 
+
+`->api()` takes 3 args:
+
+1- the row name that we will fill with data coming from API.
+2- the model namespace or direct model to fitch data from it.
+3- the label for target input
 
