@@ -3,7 +3,7 @@ our framework has a form class that can use to set the form type between `modal`
 
 ## Page
 
-you can use the form on views when you make it as `page` like
+you can use the form on views when you make it a `page` like
 
 ```php
 public function form(): FormComponent
@@ -18,7 +18,7 @@ after that use this command to generate your views
 php artisan vilt:views
 ```
 
-it will generate a 3 views for use on the `Resources/views`, you can custom it as you like.
+it will generate 3 views for use on the `Resources/views`, you can custom it as you like.
 
 ## Tabs
 
@@ -73,27 +73,27 @@ you can use `Text::class` to build a text input like this
 Text::make('name');
 ```
 
-this class working with vue `ViltText.vue`
+this class works with vue `ViltText.vue`
 
 ## Textarea
 
-you can use `Textarea::class` to build a textarea input like this
+you can use `Textarea::class` to build a Textarea input like this
 
 ```php
 Textarea::make('name');
 ```
 
-this class working with vue `ViltTextArea.vue`
+this class works with vue `ViltTextArea.vue`
 
 ## Rich
 
-you can use `Rich::class` to build a richtext input like this
+you can use `Rich::class` to build a rich text input like this
 
 ```php
 Rich::make('name');
 ```
 
-this class working with vue `ViltRich.vue`
+this class works with vue `ViltRich.vue`
 
 
 ## Number
@@ -104,9 +104,9 @@ you can use `Number::class` to build a number input like this
 Number::make('name');
 ```
 
-this class working with vue `ViltNumber.vue`
+this class works with vue `ViltNumber.vue`
 
-it's accept more methods
+it's accepted more methods
 
 ```php
 ->min(int),
@@ -122,17 +122,17 @@ you can use `Tel::class` to build a phone input like this
 Tel::make('name');
 ```
 
-this class working with vue `ViltTel.vue`
+this class works with vue `ViltTel.vue`
 
 ## Email
 
-you can use `Email::class` to build a email input like this
+you can use `Email::class` to build an email input like this
 
 ```php
 Email::make('name');
 ```
 
-this class working with vue `ViltEmail.vue`
+this class works with vue `ViltEmail.vue`
 
 ## Toggle
 
@@ -142,7 +142,7 @@ you can use `Toggle::class` to build a bool input like this
 Toggle::make('name');
 ```
 
-this class working with vue `ViltSwitch.vue`
+this class works with vue `ViltSwitch.vue`
 
 ## Color
 
@@ -152,7 +152,7 @@ you can use `Color::class` to build a color input like this
 Color::make('name');
 ```
 
-this class working with vue `ViltColor.vue`
+this class works with vue `ViltColor.vue`
 
 ## Date
 
@@ -162,18 +162,18 @@ you can use `Date::class` to build a date input like this
 Date::make('name');
 ```
 
-this class working with vue `ViltDate.vue`
+this class works with vue `ViltDate.vue`
 
 
 ## DateTime
 
-you can use `DateTime::class` to build a datetime input like this
+you can use `DateTime::class` to build a DateTime input like this
 
 ```php
 DateTime::make('name');
 ```
 
-this class working with vue `ViltDateTime.vue`
+this class works with vue `ViltDateTime.vue`
 
 
 ## Time
@@ -184,7 +184,7 @@ you can use `Time::class` to build a time input like this
 Time::make('name');
 ```
 
-this class working with vue `ViltTime.vue`
+this class works with vue `ViltTime.vue`
 
 ## Select
 
@@ -194,9 +194,9 @@ you can use `Select::class` to build a select input like this
 Select::make('name');
 ```
 
-this class working with vue `ViltSelect.vue`
+this class works with vue `ViltSelect.vue`
 
-it's has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
@@ -213,9 +213,9 @@ you can use `HasOne::class` to build a select input like this
 HasOne::make('name');
 ```
 
-this class working with vue `ViltHasOne.vue`
+this class works with vue `ViltHasOne.vue`
 
-it's has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
@@ -234,9 +234,9 @@ you can use `Relation::class` to build a select input like this
 Relation::make('name');
 ```
 
-this class working with vue `ViltRelation.vue`
+this class works with vue `ViltRelation.vue`
 
-it's has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->options(array) //you can use Options::class to add new options or array ["name"=>"", "id"=>""]
@@ -254,9 +254,9 @@ you can use `Repeater::class` to build a repeater input like this
 Repeater::make('name');
 ```
 
-this class working with vue `ViltRepeater.vue`
+this class works with vue `ViltRepeater.vue`
 
-it has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->options(array) // it must has row like Text::make(), Select::make()
@@ -264,15 +264,15 @@ it has some more methods to set options
 
 ## Schema
 
-you can use `Schema::class` to build a json input like this
+you can use `Schema::class` to build a JSON input like this
 
 ```php
 Schema::make('name');
 ```
 
-this class working with vue `ViltSchema.vue`
+this class works with vue `ViltSchema.vue`
 
-it has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->options(array) // it must has row like Text::make(), Select::make()
@@ -286,9 +286,9 @@ you can use `Media::class` to build a file input like this
 Media::make('name');
 ```
 
-this class working with vue `ViltMedia.vue`
+this class works with vue `ViltMedia.vue`
 
-it has some more methods to set options
+it has some more methods for setting options
 
 ```php
 ->max(int)
@@ -296,6 +296,13 @@ it has some more methods to set options
 ->type(string) // 'image', 'file'
 ```
 
+you can use a media lib on update "1.0.14" by use this method
+
+```php
+->type('lib')
+```
+
+I will gave you access to media lib and you can select any image [working on single image only for now], or get image for URL as option
 
 
 
